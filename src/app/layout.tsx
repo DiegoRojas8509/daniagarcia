@@ -1,16 +1,19 @@
 import type { Metadata } from 'next'
+import localFont from 'next/font/local'
+import Marco from '@/components/Marco'
 import './globals.css'
-import NavBar from '@/components/NavBar'
-import Cursor from '@/components/Cursor'
-import ProgressBar from '@/components/ProgressBar'
+
+const figtree = localFont({ src: '../fonts/figtree.woff2', weight: '300 900', variable: '--figtree', display: 'swap' })
 
 export const metadata: Metadata = {
-  title: 'Art Design ✶ DAN — Dania García',
-  description: 'Diseñadora de imagen profesional, artista multidisciplinaria, directora de arte y creativa.',
+  metadataBase: new URL('https://daniagarcia.pages.dev'),
+  title: { default: 'Dan | Art Design', template: '%s | Dan' },
+  description: 'Dan. Modelo, directora creativa, directora audiovisual y directora de arte.',
+  icons: '/img/icono-dan.png',
   openGraph: {
-    title: 'Art Design ✶ DAN',
-    description: 'Portafolio de Dania García — imagen, arte, film y eventos.',
-    images: ['/assets/dan/logos/logo-dan-black.png'],
+    title: 'Dan | Art Design',
+    description: 'Modelo, directora creativa, directora audiovisual y directora de arte.',
+    images: ['/img/retrato-1.jpg'],
     locale: 'es_MX',
     type: 'website',
   },
@@ -18,13 +21,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es">
-      <body>
-        <ProgressBar />
-        <Cursor />
-        <NavBar />
-        <main>{children}</main>
-      </body>
+    <html lang="es" className={figtree.variable}>
+      <body><Marco>{children}</Marco></body>
     </html>
   )
 }
