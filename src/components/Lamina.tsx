@@ -39,7 +39,7 @@ export default function Lamina({ datos }: { datos: Datos | LaminaLlena }) {
         <div key={letra} className="cred" style={caja(x, y, w)}><img src={`/img/${letra}.svg`} alt={letra} /><span>{nombre}</span></div>
       ))}
       {sello && (
-        <div className="c sello" style={{ ...caja(...sello), height: 'auto' }}><img src="/img/sello.svg" alt="Art Design" style={{ height: 'auto' }} /></div>
+        <div className="c sello" style={{ ...caja(...sello), height: 'auto' }}><img src="/img/logo-dan-negro.webp" alt="Dan" style={{ height: 'auto' }} /></div>
       )}
     </div>
   )

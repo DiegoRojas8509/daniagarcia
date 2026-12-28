@@ -105,7 +105,7 @@ export const INICIO: {
 export const LAMINAS: Record<Area, (Lamina | LaminaLlena)[]> = {
   audiovisual: [
     { h: [187], v: [376, 390, 665], film: ['linterna', 30, 234, 440, 220], fotos: [['linterna-1', 350, 83, 194, 169]], titulo: ['portafolio', 10, 16, 326],
-      yo: [484, 265, ['Dirección General', 'Dirección Creativa', 'Dirección de Arte', 'Styling', 'Videógrafa', 'Postproducción']], hecho: [30, 462], mano: [['camarografo', 510, 12, 148, 'Víctor Mascorro']], sello: [510, 386, 70] },
+      yo: [484, 265, ['Dirección General', 'Dirección Creativa', 'Dirección de Arte', 'Styling', 'Videógrafa', 'Postproducción']], hecho: [30, 462], mano: [['camarografo', 510, 12, 148, 'Víctor Mascorro']], sello: [517, 386, 55] },
     { h: [123, 410], v: [594], film: ['amaia', 238, 151, 412, 231], fotos: [['amaia-1', 22, 25, 178, 141], ['amaia-2', 22, 181, 178, 141], ['amaia-3', 22, 338, 178, 141]],
       yo: [209, 20, ['Dirección General', 'Dirección Creativa', 'Dirección de Arte', 'Styling', 'Dirección de Cámara', 'Postproducción']], hecho: [481, 128], mano: [['camarografo', 222, 416, 148, 'Víctor Mascorro'], ['videografo', 426, 416, 110, 'David Absalón']] },
     { h: [437], v: [28, 34, 389], film: ['cocina', 92, 15, 227, 404], fotos: [['cocina-1', 514, 25, 147, 119], ['cocina-2', 401, 50, 112, 178], ['cocina-3', 446, 267, 135, 143]],

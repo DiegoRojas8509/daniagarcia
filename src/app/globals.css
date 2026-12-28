@@ -60,7 +60,7 @@ mark{background:none;color:inherit;position:relative}.trazo{position:absolute;ov
 .actriz{display:grid;gap:24px;padding:32px;max-width:1100px;margin:auto}
 
 /* contacto */
-.conta .firma{position:absolute;left:50%;top:44%;translate:-50% -50%;width:max(110px,calc(108*var(--u)))}.conta .firma img+img{margin-top:10%}
+.conta .firma{position:absolute;left:50%;top:44%;translate:-50% -50%;width:max(110px,calc(108*var(--u)))}
 .conta .tel{position:absolute;left:4.5%;bottom:17%;width:max(170px,calc(126*var(--u)))}.conta .insta{position:absolute;left:5%;bottom:4%;width:max(262px,calc(196*var(--u)))}
 .oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 

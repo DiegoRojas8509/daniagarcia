@@ -8,7 +8,7 @@ Sigue la estructura del "portafolio B" (`../PORTA HECHO POR DAN`, HTML/JS puro),
 
 - WhatsApp: 477 843 6834
 - Instagram: `daniagarcia__` (confirmado)
-- Logo (dic 2026): luna con "~DAN.", en `public/img/logo-dan-negro.webp` y `logo-dan-blanco.webp` (fondos oscuros). Original: carpeta "Logotipo" del Drive del proyecto. El sello "Art Design" (ala de mariposa) es otra marca y sigue en Contacto y en la lámina 1 de audiovisual
+- Logo (dic 2026): luna con "~DAN.", en `public/img/logo-dan-negro.webp` y `logo-dan-blanco.webp` (fondos oscuros). Original: carpeta "Logotipo" del Drive del proyecto. Sustituye en todo el sitio al logo anterior y a la mariposa "Art Design"
 - Repo: `DiegoRojas8509/daniagarcia`
 
 ## Stack
