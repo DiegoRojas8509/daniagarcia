@@ -4,6 +4,9 @@ import MediaSlot from './MediaSlot'
 interface Slot {
   label: string
   ratio?: 'portrait' | 'landscape' | 'square' | 'wide'
+  src?: string
+  video?: string
+  alt?: string
 }
 
 interface Props {
@@ -37,7 +40,13 @@ export default function WorkSection({ id, title, role, name, cols = 3, slots, cr
       <div className={`work-grid cols-${cols}`}>
         {slots.map((slot, i) => (
           <RevealWrapper key={`${slot.label}-${i}`} scale delay={(Math.min(i, 4)) as 0 | 1 | 2 | 3 | 4}>
-            <MediaSlot label={slot.label} ratio={slot.ratio ?? 'landscape'} />
+            <MediaSlot
+              label={slot.label}
+              ratio={slot.ratio ?? 'landscape'}
+              src={slot.src}
+              video={slot.video}
+              alt={slot.alt}
+            />
           </RevealWrapper>
         ))}
       </div>

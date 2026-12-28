@@ -36,11 +36,14 @@ export default function Bio() {
         </div>
 
         <RevealWrapper scale delay={2}>
-          {/* Foto BTS / proceso */}
-          <MediaSlot label="FOTO PROCESO · 16:9" ratio="landscape" />
+          <MediaSlot
+            label="FOTO PROCESO · 16:9"
+            ratio="landscape"
+            src="/assets/dan/media/proceso.webp"
+            alt="Detrás de cámaras — set de producción"
+          />
           <div style={{ height: 'clamp(8px,1vw,16px)' }} />
-          {/* Espacio para el video del agua/manos */}
-          <MediaSlot label="VIDEO · 16:9" ratio="landscape" />
+          <MediaSlot label="VIDEO · 16:9" ratio="landscape" video="/assets/dan/video/agua.mp4" />
         </RevealWrapper>
       </div>
     </section>

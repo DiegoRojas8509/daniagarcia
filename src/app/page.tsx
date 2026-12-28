@@ -20,12 +20,12 @@ export default function Home() {
         name="Dir. Victor Mascorro · David Absalón"
         cols={3}
         slots={[
-          { label: 'STILL · 16:9', ratio: 'landscape' },
-          { label: 'VIDEO · 16:9', ratio: 'landscape' },
-          { label: 'STILL · 16:9', ratio: 'landscape' },
-          { label: 'STILL · 16:9', ratio: 'landscape' },
-          { label: 'STILL · 16:9', ratio: 'landscape' },
-          { label: 'VIDEO · 16:9', ratio: 'landscape' },
+          { label: 'STILL · 16:9', ratio: 'landscape', src: '/assets/dan/media/corto-01.webp', alt: 'Still cinematográfico — retrato en blanco y negro' },
+          { label: 'VIDEO · 16:9', ratio: 'landscape', video: '/assets/dan/video/teatro.mp4' },
+          { label: 'STILL · 16:9', ratio: 'landscape', src: '/assets/dan/media/corto-02.webp', alt: 'Still cinematográfico — silueta a contraluz' },
+          { label: 'STILL · 16:9', ratio: 'landscape', src: '/assets/dan/media/corto-03.webp', alt: 'Still cinematográfico — escenografía con herrería' },
+          { label: 'STILL · 16:9', ratio: 'landscape', src: '/assets/dan/media/corto-04.webp', alt: 'Still cinematográfico — gesto en camisa blanca' },
+          { label: 'VIDEO · 16:9', ratio: 'landscape', video: '/assets/dan/video/melloncollie.mp4' },
         ]}
         credits={[
           'Dirección General',

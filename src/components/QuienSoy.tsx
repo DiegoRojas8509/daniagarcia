@@ -34,8 +34,12 @@ export default function QuienSoy() {
         </div>
 
         <RevealWrapper scale delay={2}>
-          {/* Espacio para retrato principal de DAN */}
-          <MediaSlot label="RETRATO DAN · 3:4" ratio="portrait" />
+          <MediaSlot
+            label="RETRATO DAN · 3:4"
+            ratio="portrait"
+            src="/assets/dan/media/retrato-dan.webp"
+            alt="Retrato de Dania García en traje sastre"
+          />
         </RevealWrapper>
       </div>
     </section>
