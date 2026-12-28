@@ -13,8 +13,8 @@ export interface Lamina {
   v?: number[]
   film?: Caja
   fotos: Caja[]
-  /** título escrito a mano: archivo, x, y, ancho */
-  titulo?: [string, number, number, number]
+  /** palabras con la letra de Dan: archivo de public/frases, x, y, ancho */
+  frases?: [string, number, number, number][]
   /** lo que hizo Dan: x, y, lista */
   yo: [number, number, string[]]
   /** dónde va "Film hecho por mí." */
@@ -104,7 +104,7 @@ export const INICIO: {
    film/foto: [archivo, x, y, ancho, alto] · mano: [letra, x, y, ancho, nombre] · h/v: líneas */
 export const LAMINAS: Record<Area, (Lamina | LaminaLlena)[]> = {
   audiovisual: [
-    { h: [187], v: [376, 390, 665], film: ['linterna', 30, 234, 440, 220], fotos: [['linterna-1', 350, 83, 194, 169]], titulo: ['portafolio', 10, 16, 326],
+    { h: [187], v: [376, 390, 665], film: ['linterna', 30, 234, 440, 220], fotos: [['linterna-1', 350, 83, 194, 169]], frases: [['portafolio.svg', 10, 16, 326], ['cortometrajes.png', 166, 136, 150]],
       yo: [484, 265, ['Dirección General', 'Dirección Creativa', 'Dirección de Arte', 'Styling', 'Videógrafa', 'Postproducción']], hecho: [30, 462], mano: [['camarografo', 510, 12, 148, 'Víctor Mascorro']], sello: [517, 386, 55] },
     { h: [123, 410], v: [594], film: ['amaia', 238, 151, 412, 231], fotos: [['amaia-1', 22, 25, 178, 141], ['amaia-2', 22, 181, 178, 141], ['amaia-3', 22, 338, 178, 141]],
       yo: [209, 20, ['Dirección General', 'Dirección Creativa', 'Dirección de Arte', 'Styling', 'Dirección de Cámara', 'Postproducción']], hecho: [481, 128], mano: [['camarografo', 222, 416, 148, 'Víctor Mascorro'], ['videografo', 426, 416, 110, 'David Absalón']] },
@@ -112,28 +112,28 @@ export const LAMINAS: Record<Area, (Lamina | LaminaLlena)[]> = {
       yo: [525, 157, ['Dirección General', 'Dirección Creativa', 'Dirección de Arte', 'Styling', 'Dirección de Cámara', 'Postproducción']], hecho: [276, 441], mano: [['videografo', 38, 442, 110, 'Curre']] },
     { h: [439], v: [234], film: ['atl', 301, 50, 230, 404], fotos: [['atl-1', 15, 34, 205, 111], ['atl-2', 73, 155, 246, 136], ['atl-3', 18, 300, 216, 121]],
       yo: [541, 46, ['Dirección de Arte', 'Dirección Creativa', 'Dirección de Cámara', 'Postproducción']], hecho: [301, 461], mano: [['videografo', 38, 442, 110, 'Cristopher Chinchillas']] },
-    { h: [321, 485], v: [50, 133], film: ['lentes', 70, 151, 451, 254], fotos: [['lentes-1', 443, 50, 206, 122]],
+    { frases: [['videografa.png', 160, 62, 150]], h: [321, 485], v: [50, 133], film: ['lentes', 70, 151, 451, 254], fotos: [['lentes-1', 443, 50, 206, 122]],
       yo: [541, 184, ['Dirección Creativa', 'Dirección de Arte', 'Styling', 'Videógrafa', 'Postproducción']], hecho: [332, 128], mano: [] }
   ],
   creativa: [
-    { h: [51, 482], v: [583, 606], film: ['te', 50, 65, 230, 403], fotos: [['te-1', 443, 31, 184, 235], ['te-2', 331, 160, 136, 155]],
+    { frases: [['directora-creativa.png', 296, 90, 134], ['vestuario.png', 477, 285, 98]], h: [51, 482], v: [583, 606], film: ['te', 50, 65, 230, 403], fotos: [['te-1', 443, 31, 184, 235], ['te-2', 331, 160, 136, 155]],
       yo: [331, 328, ['Dirección Creativa', 'Dirección de Arte', 'Styling']], hecho: [50, 484], mano: [['fotografo', 441, 410, 100, 'Anthonio Ariza']] },
     { h: [37, 483], v: [97, 430, 442], film: ['teatro', 455, 51, 230, 403], fotos: [['teatro-1', 69, 32, 208, 246], ['teatro-2', 288, 51, 131, 168], ['teatro-3', 40, 279, 114, 175], ['teatro-4', 174, 320, 143, 173]],
       yo: [288, 228, ['Dirección Creativa', 'Dirección de Arte', 'Styling']], hecho: [455, 460], mano: [['fotografo', 322, 322, 100, 'Marce Ayala'], ['gaffer', 322, 396, 92, 'Bruno Galmez']] },
     { fotos: [['joya-1', 0, 0, 173, 504], ['joya-2', 188, 18, 108, 162], ['joya-3', 186, 186, 177, 119], ['joya-4', 406, 40, 119, 179], ['joya-5', 538, 18, 136, 204], ['joya-6', 242, 312, 258, 172], ['joya-7', 512, 235, 169, 252]],
-      yo: [301, 14, ['Dirección Creativa', 'Styling']], mano: [['fotografo', 389, 228, 100, 'Chantal Moreno']], titulo: ['producto', 194, 310, 32] },
-    { fotos: [['retrato-1', 215, 11, 343, 229], ['retrato-2', 20, 115, 182, 274], ['retrato-3', 322, 247, 176, 247], ['retrato-4', 510, 247, 165, 247]],
+      yo: [301, 14, ['Dirección Creativa', 'Styling']], mano: [['fotografo', 389, 228, 100, 'Chantal Moreno']], frases: [['producto.svg', 194, 310, 32]] },
+    { frases: [['stylist.png', 575, 80, 100]], fotos: [['retrato-1', 215, 11, 343, 229], ['retrato-2', 20, 115, 182, 274], ['retrato-3', 322, 247, 176, 247], ['retrato-4', 510, 247, 165, 247]],
       yo: [570, 186, ['Dirección Creativa', 'Dirección de Arte', 'Styling']], mano: [['fotografo', 20, 20, 100, 'Chantal Moreno']] }
   ],
   arte: [
-    { h: [75], v: [68, 85], film: ['ventana', 237, 50, 227, 404], fotos: [['ventana-1', 504, 35, 145, 217]],
+    { frases: [['directora-de-arte.png', 94, 34, 134]], h: [75], v: [68, 85], film: ['ventana', 237, 50, 227, 404], fotos: [['ventana-1', 504, 35, 145, 217]],
       yo: [94, 86, ['Dirección Creativa', 'Dirección de Arte', 'Styling']], hecho: [237, 460], mano: [['fotografo', 485, 394, 100, 'Chantal Moreno']] },
     { llena: 'sofa' },
     { fotos: [['sotano-1', 15, 31, 191, 258], ['sotano-2', 222, 16, 303, 212], ['sotano-3', 50, 300, 266, 177], ['sotano-4', 341, 254, 315, 211]],
       yo: [541, 181, ['Dirección Creativa', 'Dirección de Arte', 'Styling']], mano: [['fotografo', 223, 233, 100, 'Chantal Moreno']] },
     { fotos: [['bodega-1', 35, 12, 184, 276], ['bodega-2', 242, 29, 174, 259], ['bodega-3', 20, 301, 285, 191], ['bodega-4', 440, 139, 235, 352]],
       yo: [314, 298, ['Dirección Creativa', 'Dirección de Arte', 'Styling']], mano: [['fotografo', 441, 44, 100, 'Chantal Moreno']] },
-    { h: [64, 322], v: [526, 542, 680], film: ['imagen', 50, 50, 227, 404], fotos: [['imagen-1', 456, 77, 211, 168], ['imagen-2', 327, 179, 164, 131]],
+    { frases: [['maquillaje.png', 289, 84, 24]], h: [64, 322], v: [526, 542, 680], film: ['imagen', 50, 50, 227, 404], fotos: [['imagen-1', 456, 77, 211, 168], ['imagen-2', 327, 179, 164, 131]],
       yo: [351, 336, ['Diseño de Imagen Personal']], hecho: [50, 460], mano: [] }
   ]
 }
@@ -160,6 +160,22 @@ export const PROP: Record<string, number> = {
 export const FILM: Record<string, number> = {
   amaia: 410 / 230, imagen: 226 / 402, atl: 210 / 402, ventana: 226 / 402,
 }
+
+/** Lo que dice cada archivo de public/frases */
+export const FRASES: Record<string, string> = {
+  'portafolio.svg': 'Portafolio',
+  'cortometrajes.png': 'Cortometrajes',
+  'producto.svg': 'Producto',
+  'videografa.png': 'Videógrafa',
+  'directora-creativa.png': 'Directora creativa',
+  'vestuario.png': 'Vestuario',
+  'stylist.png': 'Stylist',
+  'directora-de-arte.png': 'Directora de arte',
+  'maquillaje.png': 'Maquillaje',
+}
+
+/** Frases verticales: en celular no se muestran */
+export const VERTICALES = ['producto.svg', 'maquillaje.png']
 
 /** Descripción de cada foto para lectores de pantalla y buscadores */
 export const ALT: Record<string, string> = {

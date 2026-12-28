@@ -37,7 +37,7 @@ npm run build    # genera out/
 ## Reglas de diseño
 - Cada página es una **hoja de 700 × 504**, las medidas de Canva; `--u` la escala a la pantalla. Las posiciones de `book.ts` están en esas unidades. En celular vertical las láminas pasan a columnas.
 - Fondo `#f4f4f4`, tinta negra, líneas finas. El color entra solo por las fotos.
-- Tipografía: Figtree (local). **La letra de Dan son SVG en `public/img`, nunca una fuente parecida.**
+- Tipografía: Figtree (local). **La letra de Dan son imágenes en `public/frases` (el nombre del archivo es lo que dice), nunca una fuente parecida.** Se colocan en las láminas con `frases` en `book.ts`. Sin usar todavía: `event-planner`, `eventos`, `pasarelas`, `arte`
 - Films en silencio y en bucle dentro de las láminas; con sonido al tocarlos en el inicio.
 
 ## Medios

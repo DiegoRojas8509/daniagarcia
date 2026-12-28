@@ -59,6 +59,8 @@ export default function QuienSoy() {
         <p><mark data-r="onda">una respuesta sensorial.</mark> Por ello, cuido los detalles como parte esencial del </p>
         <p>resultado, entendiendo y profundizando <mark data-r="circ">en cada proyecto.</mark></p>
       </div>
+      <div className="c frase" style={{ ...caja(481, 34, 195), height: 'auto' }}><img src="/frases/disenadora-de-imagen-profesional.png" alt="Diseñadora de imagen profesional" /></div>
+      <div className="c frase" style={{ ...caja(481, 184, 170), height: 'auto' }}><img src="/frases/artista-multidisciplinada.png" alt="Artista multidisciplinada" /></div>
       <div className="c" style={caja(481, 68, 195, 106)}><img src="/img/proceso.jpg" alt="Dan trabajando en un set" /></div>
       <div className="banda">
         {DATOS.presentacion

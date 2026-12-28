@@ -58,7 +58,7 @@ export default function Inicio() {
       })}
 
       <Link className="c quien" href="/quien-soy" aria-label="¿Quién soy?" style={caja(562, 34, 94, 150, { '--cx': 74, '--cy': 7, '--cw': 25.5 })}>
-        <img src="/img/quien.svg" alt="" />
+        <img src="/frases/quien-soy.svg" alt="" />
       </Link>
       <div className="c marca" style={caja(577, 300, 96, 127, { '--cx': 79, '--cy': 47.5, '--cw': 17 })}>
         <img src="/img/logo-dan-negro.webp" alt="Dan" />
