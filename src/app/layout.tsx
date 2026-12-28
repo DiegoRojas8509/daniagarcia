@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://daniagarcia.pages.dev'),
   title: { default: 'Dan | Art Design', template: '%s | Dan' },
   description: 'Dan. Modelo, directora creativa, directora audiovisual y directora de arte.',
-  icons: '/img/logo-dan.svg',
+  icons: '/img/icono-dan.png',
   openGraph: {
     title: 'Dan | Art Design',
     description: 'Modelo, directora creativa, directora audiovisual y directora de arte.',

@@ -31,7 +31,7 @@ export default function Marco({ children }: { children: React.ReactNode }) {
       <main id="vista">{children}</main>
       {dentro && (
         <nav id="barra" aria-label="Navegación">
-          <Link href="/" className="volver"><img src="/img/logo-dan.svg" alt="" /><span>Volver al inicio</span></Link>
+          <Link href="/" className="volver"><img src={`/img/logo-dan-${seccion === 'contacto' ? 'blanco' : 'negro'}.webp`} alt="" /><span>Volver al inicio</span></Link>
           <h1 id="donde">{NOMBRE[seccion]}</h1>
           {siguiente && (
             <div id="paso">

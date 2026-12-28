@@ -61,7 +61,7 @@ export default function Inicio() {
         <img src="/img/quien.svg" alt="" />
       </Link>
       <div className="c marca" style={caja(577, 300, 96, 127, { '--cx': 79, '--cy': 47.5, '--cw': 17 })}>
-        <img src="/img/logo-dan.svg" alt="Dan" />
+        <img src="/img/logo-dan-negro.webp" alt="Dan" />
       </div>
 
       {opciones.map((o) => (

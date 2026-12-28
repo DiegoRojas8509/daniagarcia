@@ -7,7 +7,8 @@ Portafolio ("book") de **Dania García**, marca **Art Design ✶ DAN**: director
 Sigue la estructura del "portafolio B" (`../PORTA HECHO POR DAN`, HTML/JS puro), que a su vez reproduce las láminas de Canva de Dan (`../REFERENCIAS, FOTOS Y VIDEOS PORTAFOLIO/REFE CANVA`). La versión anterior (página única con scroll) quedó en el commit "snapshot portfolio A".
 
 - WhatsApp: 477 843 6834
-- Instagram: `daniagarcia__` (así está en su letra y en el B; la versión anterior enlazaba a `dania.garcia__`, por confirmar con Dan)
+- Instagram: `daniagarcia__` (confirmado)
+- Logo (dic 2026): luna con "~DAN.", en `public/img/logo-dan-negro.webp` y `logo-dan-blanco.webp` (fondos oscuros). Original: carpeta "Logotipo" del Drive del proyecto. El sello "Art Design" (ala de mariposa) es otra marca y sigue en Contacto y en la lámina 1 de audiovisual
 - Repo: `DiegoRojas8509/daniagarcia`
 
 ## Stack
@@ -56,6 +57,7 @@ Originales en `../REFERENCIAS, FOTOS Y VIDEOS PORTAFOLIO`. En la web: 720 px de 
 
 ## Pendientes
 - [ ] Conseguir los originales de `lentes` y `ventana`
-- [ ] Confirmar el usuario de Instagram
+- [ ] Cambiar las fotos copiadas del B por los originales (REFERENCIAS y Drive) y pasarlas a WebP
+- [ ] Inicio con movimiento: las 4 fotos con film se reproducen solas, en silencio (por confirmar con Diego)
 - [ ] Datos de la ficha de modelo, video de presentación y reel de actriz
 - [ ] Decidir si entran los films sin usar: Mezclilla NF (sale en la lámina 7 de Canva), Model NF, Alejandro Peña, Ejercicio Umeri, yellow shadow
